@@ -1,112 +1,147 @@
-# <img src="https://img.shields.io/badge/HELLO%2C%20I'M-SARANYAA%20MURUGESAN-8B3A50?style=for-the-badge" alt="Hello, I'm Saranyaa Murugesan"/>
+ <!-- Header -->
+<div align="center">
 
-### M.Sc. Applied Data Science | AI & Machine Learning | Data Analytics
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:765477,50:A77B96,100:E4A6A6&text=Saranyaa%20Murugesan&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Machine%20Learning&descSize=14&descAlignY=60&animation=fadeIn" width="100%" />
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/saranyaa-murugesan/"><img src="https://img.shields.io/badge/LinkedIn-8B3A50?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:inspiresaranyaa@gmail.com"><img src="https://img.shields.io/badge/Email-AF7185?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Saranyaa05"><img src="https://img.shields.io/badge/GitHub-343434?style=flat-square&logo=github&logoColor=white" /></a>
-</p>
+### Hello! I'm glad you're here. 🌷
 
----
+**M.Sc. Applied Data Science | AI & Machine Learning | Data Analytics**
 
-## About Me
+I enjoy turning ideas into practical applications through data, intelligent systems, and thoughtful problem-solving.
 
-I am a postgraduate student in **Applied Data Science** with a background in Data Science. I am interested in building practical solutions using machine learning, artificial intelligence, and data analytics.
+<a href="https://www.linkedin.com/in/saranyaa-murugesan/"><img src="https://img.shields.io/badge/LinkedIn-765477?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:inspiresaranyaa@gmail.com"><img src="https://img.shields.io/badge/Email-B78396?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://saranyaa-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-9B789F?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Saranyaa05"><img src="https://img.shields.io/badge/GitHub-34313A?style=flat-square&logo=github&logoColor=white" /></a>
 
-I enjoy working on projects involving data processing, predictive modelling, explainable AI, and intelligent automation. I am continuously developing my technical skills through hands-on projects and learning.
-
-<p>
-  <img src="https://img.shields.io/badge/Education-M.Sc.%20Applied%20Data%20Science-8B3A50?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20ML-AF7185?style=flat-square" />
-  <img src="https://img.shields.io/badge/CGPA-9.0-8B3A50?style=flat-square" />
-</p>
+</div>
 
 ---
 
-## Featured Projects
+## A little about me
 
-### 01. AI-Powered Phishing Campaign Detection and Autonomous Response System
+I'm a postgraduate student pursuing **M.Sc. Applied Data Science**, with a B.Sc. background in Data Science.
 
-<a href="https://github.com/Saranyaa05/AI-Phishing-Campaign-Detection">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-8B3A50?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+My interests lie in exploring how data and AI can solve practical problems. I enjoy working across different stages of development, from understanding and processing data to building models and turning them into interactive applications.
 
-A cybersecurity platform that detects phishing emails, identifies relationships between coordinated phishing attacks, and simulates incident response actions.
+A few things I enjoy exploring:
 
-- Hybrid rule-based and LLM-powered threat detection.
-- Phishing campaign correlation and relationship visualization.
-- Risk-based SOAR response simulation.
-- Gmail integration and explainable threat reports.
+- 🤖 Machine Learning and Deep Learning
+- 🧠 Explainable AI and intelligent applications
+- 📊 Data Analytics and Visualization
+- ⚙️ AI-powered tools and workflow automation
 
-**Tech Stack**
+---
 
-`Python` `FastAPI` `Streamlit` `SQLite` `Ollama` `NetworkX`
+## Things I've been building ✨
 
-### 02. Brain Tumor Detection Using Deep Learning
+A selection of projects where I've explored different ideas, technologies, and approaches.
 
-<a href="https://github.com/Saranyaa05/brain_tumor_detection">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-8B3A50?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+### 01 · TalentMatch AI
+
+**Explainable Resume-to-Job Matching & Recruitment Intelligence**
+
+A recruitment intelligence platform that analyses resumes against job descriptions, evaluates candidate suitability, and provides evidence-backed matching scores.
+
+- Resume parsing and job requirement extraction.
+- Explainable skill matching and weighted scoring.
+- Candidate comparison and interview question generation.
+- Downloadable candidate evaluation reports.
+
+`React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `LLM`
+
+[↗ View Repository](https://github.com/Saranyaa05/TalentMatchAI) · [Live Application](https://frontend-sara-5082.vercel.app)
+
+### 02 · AI-Powered Phishing Campaign Detection
+
+**Cybersecurity · Threat Intelligence · Automated Response**
+
+A cybersecurity platform that detects suspicious emails, connects related phishing attempts, and simulates risk-based incident response.
+
+- Hybrid rule-based and local LLM-powered threat analysis.
+- Phishing campaign correlation and relationship graphs.
+- Risk scoring with explainable threat reports.
+- Gmail integration and simulated SOAR response workflows.
+
+`Python` `FastAPI` `Streamlit` `Ollama` `NetworkX` `SQLite`
+
+[↗ View Repository](https://github.com/Saranyaa05/AI-Phishing-Campaign-Detection)
+
+### 03 · Brain Tumor Detection
+
+**Deep Learning · Medical Image Classification**
 
 A deep learning application that classifies brain MRI images into Glioma, Meningioma, Pituitary, and No Tumor categories.
 
 - EfficientNetB0-based transfer learning.
-- Attention mechanism for feature representation.
-- Grad-CAM visualization for model explainability.
-- Interactive MRI classification using Streamlit.
+- Attention-based feature representation.
+- Grad-CAM heatmaps for model explainability.
+- Interactive image classification with Streamlit.
 
-**Tech Stack**
+`Python` `TensorFlow` `Keras` `OpenCV` `Streamlit`
 
-`Python` `TensorFlow` `Keras` `EfficientNetB0` `OpenCV` `Streamlit`
+[↗ View Repository](https://github.com/Saranyaa05/brain_tumor_detection)
 
-### More Projects
+### 04 · YouTube Comment Sentiment Analysis
 
-Explore my other projects and experiments in Data Science, AI, and Machine Learning.
+**Natural Language Processing · Sentiment Analysis**
 
-<a href="https://github.com/Saranyaa05?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-AF7185?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+A Streamlit application that analyses YouTube comments and presents an overview of audience sentiment using a pretrained DistilBERT model.
+
+- Fetches video information and comments through YouTube Data API.
+- Classifies comments as positive or negative.
+- Visualizes sentiment distribution and confidence scores.
+- Supports detailed analysis and CSV export.
+
+`Python` `Transformers` `PyTorch` `Streamlit` `Plotly`
+
+[↗ View Repository](https://github.com/Saranyaa05/Youtube_SentimentAnalysis)
+
+<div align="center">
+
+<a href="https://github.com/Saranyaa05?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-89688F?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
 
 ---
 
-## Technical Skills
+## My technical toolkit
 
-**Programming Languages**
+**Languages & Data**
 
-![Python](https://img.shields.io/badge/Python-343434?style=flat-square&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/SQL-343434?style=flat-square&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-343434?style=flat-square&logo=r&logoColor=276DC3)
+![Python](https://img.shields.io/badge/Python-765477?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-89688F?style=flat-square&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-A77B96?style=flat-square&logo=r&logoColor=white)
 
 **Machine Learning & AI**
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-343434?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-343434?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![Keras](https://img.shields.io/badge/Keras-343434?style=flat-square&logo=keras&logoColor=D00000)
-![Pandas](https://img.shields.io/badge/Pandas-343434?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-343434?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-765477?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-89688F?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-A77B96?style=flat-square&logo=keras&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-765477?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-89688F?style=flat-square&logo=numpy&logoColor=white)
 
-**Development & Automation**
+**Development & AI Applications**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-343434?style=flat-square&logo=fastapi&logoColor=009688)
-![Streamlit](https://img.shields.io/badge/Streamlit-343434?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![React](https://img.shields.io/badge/React-343434?style=flat-square&logo=react&logoColor=61DAFB)
-![n8n](https://img.shields.io/badge/n8n-343434?style=flat-square&logo=n8n&logoColor=EA4B71)
+![FastAPI](https://img.shields.io/badge/FastAPI-765477?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-89688F?style=flat-square&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-A77B96?style=flat-square&logo=react&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-765477?style=flat-square&logo=n8n&logoColor=white)
 
 **Databases, Visualization & Tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-343434?style=flat-square&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-343434?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Power BI](https://img.shields.io/badge/Power%20BI-343434?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Tableau](https://img.shields.io/badge/Tableau-343434?style=flat-square&logo=tableau&logoColor=E97627)
-![Git](https://img.shields.io/badge/Git-343434?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-343434?style=flat-square&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-765477?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-89688F?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-A77B96?style=flat-square&logo=powerbi&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-765477?style=flat-square&logo=tableau&logoColor=white)
+![Git](https://img.shields.io/badge/Git-89688F?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-34313A?style=flat-square&logo=github&logoColor=white)
 
 ---
 
 ## Experience
 
-**AI Engineer Trainee | DriveThru Data**
+**AI Engineer Trainee · DriveThru Data**
 
 *September 2026 – November 2026*
 
@@ -114,7 +149,7 @@ Explore my other projects and experiments in Data Science, AI, and Machine Learn
 - Worked with React to build workflow-based interfaces.
 - Explored RAG-based approaches and AI-powered automation.
 
-**Analyst Intern | Monolith Research and Training Labs**
+**Analyst Intern · Monolith Research and Training Labs**
 
 *2026*
 
@@ -124,29 +159,35 @@ Explore my other projects and experiments in Data Science, AI, and Machine Learn
 
 ---
 
-## Education
+## Education 🎓
 
 **M.Sc. Applied Data Science**
 
-SRM Institute of Science and Technology | 2025–2027
-
-CGPA: **9.0**
+SRM Institute of Science and Technology  
+2025 – 2027 · CGPA: **9.0**
 
 **B.Sc. Data Science**
 
-M.O.P. Vaishnav College for Women | 2022–2025
+M.O.P. Vaishnav College for Women  
+2022 – 2025
 
 ---
 
-## Let's Connect
+## Let's connect! 💌
 
-I am interested in opportunities involving Data Science, Machine Learning, Artificial Intelligence, and Data Analytics.
+I'm always interested in connecting with people working on Data Science, AI, Machine Learning, and analytics.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/saranyaa-murugesan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B3A50?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:inspiresaranyaa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-AF7185?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+Whether it's sharing ideas, discussing projects, or exploring opportunities, feel free to reach out!
 
-<p align="center">
-  <sub><i>Learning continuously. Building thoughtfully. Growing with every project.</i></sub>
-</p>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/saranyaa-murugesan/"><img src="https://img.shields.io/badge/LET'S%20CONNECT-765477?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:inspiresaranyaa@gmail.com"><img src="https://img.shields.io/badge/SAY%20HELLO-B78396?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/>
+
+*Curious mind. Meaningful projects. Always learning.* 🌸
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:765477,50:A77B96,100:E4A6A6&height=90&section=footer" width="100%" />
+
+</div>
